@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Next Studio | AI Content Strategy</title>
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<main class="shell">
+<header>
+  <div class="brand"><div class="mark">N</div><div><b>NEXT STUDIO</b><span>AI Content Strategy</span></div></div>
+  <div class="right"><span class="status">● AI STRATEGY SYSTEM</span><div class="langs"><button id="es" class="on">ES</button><button id="en">EN</button></div></div>
+</header>
+
+<section class="hero">
+ <div class="heroCopy">
+  <span class="kicker" data-i="kicker">✦ ESTRATEGIA INTELIGENTE DE CONTENIDO</span>
+  <h1 data-i="hero">Convierte contenido<br><em>en estrategia.</em></h1>
+  <p data-i="sub">Diseña publicaciones con intención: atraer atención, construir autoridad, generar confianza y convertir oportunidades.</p>
+  <div class="chips"><span data-i="c1">01 · Objetivo</span><span data-i="c2">02 · Cliente</span><span data-i="c3">03 · Mensaje</span><span data-i="c4">04 · Conversión</span></div>
+ </div>
+ <aside class="advisor">
+   <div class="orb"><span>AI</span></div>
+   <small>AI STRATEGY ADVISOR</small>
+   <h2 data-i="adtitle">No publiques por publicar.</h2>
+   <p data-i="adtext">Cada contenido debe tener una función dentro del recorrido del cliente.</p>
+   <div class="flow"><span data-i="f1">ATRAER</span><i>→</i><span data-i="f2">CONECTAR</span><i>→</i><span data-i="f3">CONVERTIR</span></div>
+ </aside>
+</section>
+
+<section class="panel">
+ <div class="panelHead"><div><span class="kicker" data-i="setup">CONFIGURA LA ESTRATEGIA</span><h2 data-i="setupTitle">¿Qué queremos lograr?</h2></div><span class="step">STRATEGY / 01</span></div>
+ <div class="form">
+  <label><span data-i="industry">Industria</span><select id="industry"></select></label>
+  <label><span data-i="objective">Objetivo</span><select id="objective"></select></label>
+  <label><span data-i="platform">Plataforma</span><select id="platform"></select></label>
+  <label><span data-i="period">Período de estrategia</span><select id="periodSelect"></select></label>
+  <label><span data-i="audience">Cliente ideal</span><input id="audience" data-ph="audiencePh" placeholder="Ej. Dueños de restaurantes"></label>
+  <label class="wide"><span data-i="offer">Servicio / oferta a impulsar</span><input id="offer" data-ph="offerPh" placeholder="Ej. Website + sistema de pedidos"></label>
+  <button id="generate" class="generate" data-i="generate">✦ CREAR ESTRATEGIA</button>
+ </div>
+</section>
+
+<section id="result" class="results">
+ <div class="resultHead"><div><span class="kicker" data-i="plan">PLAN ESTRATÉGICO</span><h2 data-i="planTitle">Ruta de contenido recomendada</h2></div><span class="signal">AI SIGNAL · READY</span></div>
+ <div id="notice" class="notice" role="status" aria-live="polite"></div>
+ <div id="overview" class="overview"></div>
+ <div id="cards" class="cards"></div>
+</section>
+
+<section class="architecture">
+ <span class="kicker" data-i="architecture">ARQUITECTURA DE CONVERSIÓN</span>
+ <div class="journey"><div><b>01</b><strong data-i="j1">Atracción</strong><span data-i="j1s">Detener el scroll</span></div><i>→</i><div><b>02</b><strong data-i="j2">Valor</strong><span data-i="j2s">Enseñar algo útil</span></div><i>→</i><div><b>03</b><strong data-i="j3">Confianza</strong><span data-i="j3s">Demostrar capacidad</span></div><i>→</i><div><b>04</b><strong data-i="j4">Conversión</strong><span data-i="j4s">Provocar acción</span></div></div>
+</section>
+</main>
+<div id="postModal" class="modal" aria-hidden="true">
+ <div class="modalBackdrop" data-close></div>
+ <section class="postPanel" role="dialog" aria-modal="true" aria-labelledby="postTitle">
+  <aside class="studioSidebar"><div class="studioBrand"><b>N</b><span>NEXT STUDIO</span></div><nav><span>⌁ Strategy</span><span>▦ Calendar</span><span class="active">✦ Post Studio</span><span>◷ History</span><span>◇ Brands</span><span>⚙ Settings</span><span>? Help</span></nav></aside>
+  <div class="studioMain"><button class="modalClose" data-close aria-label="Close">×</button><header class="studioHeader"><div><span class="kicker">AI POST STUDIO</span><h2 id="postTitle"></h2></div><div id="studioMeta" class="studioMeta"></div></header><div id="postStatus" class="notice" role="status"></div><div id="postBody"></div></div>
+ </section>
+</div>
+<script src="v4.js"></script>
+</body></html>
